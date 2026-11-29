@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "email": "poojarakholiya2610@gmail.com",
+    "timestamp": 1795889611896,
+    "language": "javascript",
+    "status": "Accepted",
+    "code": "var solve = function(num) {\n  return num.toString().split('').reduce((sum, d) => sum + Number(d), 0);\n};"
+  }
+]
