@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "email": "amankgn108@gmail.com",
+    "timestamp": 1796233819595,
+    "language": "mysql",
+    "status": "Accepted",
+    "code": "SELECT name \nFROM Employees \nORDER BY hire_date \nASC LIMIT 1;\n"
+  },
+  {
+    "email": "pulkitkhanna999@gmail.com",
+    "timestamp": 1796234506689,
+    "language": "mysql",
+    "status": "Accepted",
+    "code": "SELECT name \nFROM Employees \nORDER BY hire_date \nASC LIMIT 1;"
+  }
+]
