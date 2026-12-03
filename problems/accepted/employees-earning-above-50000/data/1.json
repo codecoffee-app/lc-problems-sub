@@ -33,5 +33,12 @@
     "language": "mysql",
     "status": "Accepted",
     "code": "SELECT * FROM EMPLOYEES\nWHERE SALARY >50000;\n"
+  },
+  {
+    "email": "abhishek21yadav97@gmail.com",
+    "timestamp": 1796292555525,
+    "language": "mysql",
+    "status": "Accepted",
+    "code": "select * from Employees where salary > 50000"
   }
 ]
