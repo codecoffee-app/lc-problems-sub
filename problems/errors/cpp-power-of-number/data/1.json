@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "email": "pathakdhananjaysanjay@gmail.com",
+    "timestamp": 1796843592245,
+    "language": "cpp",
+    "status": "Wrong Answer",
+    "code": "//Write your code here\n#include<stdio.h>\n\nint main()\n{\n  int x,n,a;\n  printf(\"Input no\");\n  scanf(\"%d\",&x);\n  printf(\"Input power\");\n  scanf(\"%d\",&n);\n  a = (x)^n;\n  printf(\"Output\",a);\n  \n  return 0;\n}"
+  }
+]
