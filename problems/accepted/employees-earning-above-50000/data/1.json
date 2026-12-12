@@ -40,5 +40,12 @@
     "language": "mysql",
     "status": "Accepted",
     "code": "select * from Employees where salary > 50000"
+  },
+  {
+    "email": "naikarrahul6@gmail.com",
+    "timestamp": 1797051286188,
+    "language": "mysql",
+    "status": "Accepted",
+    "code": "Select *\nfrom Employees\nwhere salary > 50000"
   }
 ]

@@ -47,5 +47,12 @@
     "language": "mysql",
     "status": "Accepted",
     "code": "select *from Employees"
+  },
+  {
+    "email": "naikarrahul6@gmail.com",
+    "timestamp": 1797051053539,
+    "language": "mysql",
+    "status": "Accepted",
+    "code": "Select *\nFrom Employees \n\n\n"
   }
 ]
