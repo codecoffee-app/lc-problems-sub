@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "email": "amankgn108@gmail.com",
+    "timestamp": 1797225747058,
+    "language": "cpp",
+    "status": "Accepted",
+    "code": "//Write your code here\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    if(n % 2 == 0) cout << \"Even\";\n    else cout << \"Odd\";\n    return 0;\n}\n"
+  }
+]

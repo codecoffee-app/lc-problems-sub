@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "email": "poojakarale250@gmail.com",
+    "timestamp": 1797180163899,
+    "language": "cpp",
+    "status": "Accepted",
+    "code": "//Write your code here\n\n#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nint main()\n{\n    double area, length, width;\n\n    cin >> length >> width;\n\n    area = length * width;\n\n    cout << fixed << setprecision(2) << area;\n\n    return 0;\n}\n"
+  }
+]
