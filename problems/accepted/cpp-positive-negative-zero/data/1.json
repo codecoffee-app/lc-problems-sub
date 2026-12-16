@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "email": "poojakarale250@gmail.com",
+    "timestamp": 1797398037091,
+    "language": "cpp",
+    "status": "Accepted",
+    "code": "//Write your code here\n#include<iostream>\nusing namespace std;\n\nint main(){\n  int n;\n  cin >> n;\n  \n  if(n >= 1){\n    cout << \"Positive\";\n  }\n  else if(n < 0){\n    cout<< \"Negative\";\n  }\n  else {\n    cout<< \"Zero\";\n  }\n  return 0;\n}"
+  }
+]
