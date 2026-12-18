@@ -47,5 +47,12 @@
     "language": "mysql",
     "status": "Accepted",
     "code": "Select *\nfrom Employees\nwhere salary > 50000"
+  },
+  {
+    "email": "imvikrnt@gmail.com",
+    "timestamp": 1797506216435,
+    "language": "mysql",
+    "status": "Accepted",
+    "code": "select * from Employees where salary>50000"
   }
 ]

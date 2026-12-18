@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "email": "denz2701@gmail.com",
+    "timestamp": 1797548431713,
+    "language": "mysql",
+    "status": "Wrong Answer",
+    "code": "select sum(o.amount), e.name from orders o\nleft join employees e on e.emp_id = o.emp_id\ngroup by e.name \n"
+  },
+  {
+    "email": "denz2701@gmail.com",
+    "timestamp": 1797548469434,
+    "language": "mysql",
+    "status": "System Error",
+    "code": "select sum(o.amount) as total_amount, e.name from orders o\nleft join employees e on e.emp_id = o.emp_id\ngroup by all\n"
+  },
+  {
+    "email": "denz2701@gmail.com",
+    "timestamp": 1797548492014,
+    "language": "mysql",
+    "status": "System Error",
+    "code": "select sum(o.amount) as total_amount, e.name from orders o\nleft join employees e on e.emp_id = o.emp_id\ngroup by total_amount, name\n"
+  },
+  {
+    "email": "denz2701@gmail.com",
+    "timestamp": 1797548549072,
+    "language": "mysql",
+    "status": "Wrong Answer",
+    "code": "select sum(o.amount) as total_amount, e.name from orders o\nleft join employees e on e.emp_id = o.emp_id\ngroup by o.amount, e.name\n"
+  }
+]

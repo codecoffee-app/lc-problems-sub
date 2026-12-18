@@ -5,5 +5,19 @@
     "language": "mysql",
     "status": "Wrong Answer",
     "code": "select * from employees where salary > 5000;"
+  },
+  {
+    "email": "imvikrnt@gmail.com",
+    "timestamp": 1797506111601,
+    "language": "mysql",
+    "status": "Wrong Answer",
+    "code": "select * from Employees where salary>=5000"
+  },
+  {
+    "email": "imvikrnt@gmail.com",
+    "timestamp": 1797506173256,
+    "language": "mysql",
+    "status": "Wrong Answer",
+    "code": "select * from Employees where salary>5000"
   }
 ]

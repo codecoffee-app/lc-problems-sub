@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "email": "poojakarale250@gmail.com",
+    "timestamp": 1797485104831,
+    "language": "cpp",
+    "status": "Accepted",
+    "code": "//Write your code here\n#include <iostream>\nusing namespace std;\n\nint main()\n{\n    int a, b;\n    cin >> a >> b;\n\n    if (a > b) {\n        cout << a;\n    }\n    else {\n        cout << b;\n    }\n\n    return 0;\n}"
+  }
+]
