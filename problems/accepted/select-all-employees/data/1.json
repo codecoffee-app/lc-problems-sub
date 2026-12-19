@@ -61,5 +61,12 @@
     "language": "mysql",
     "status": "Accepted",
     "code": "select * from Employees"
+  },
+  {
+    "email": "michalza.r@gmail.com",
+    "timestamp": 1797636265337,
+    "language": "mysql",
+    "status": "Accepted",
+    "code": "select * from employees;"
   }
 ]
