@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "email": "mauryakoshnath@gmail.com",
+    "timestamp": 1797655769205,
+    "language": "cpp",
+    "status": "Accepted",
+    "code": "//Write your code here\n#include<iostream>\nusing namespace std;\n  int main (){\n     int a ;\n     cin >> a ; \n       int b ;\n       cin >> b ;\n     int mod = a  % b ;\n     cout<<  mod ; \n     \n    return 0;\n  }"
+  },
+  {
+    "email": "poojakarale250@gmail.com",
+    "timestamp": 1797669802977,
+    "language": "cpp",
+    "status": "Accepted",
+    "code": "//Write your code here\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n    cout << a % b;\n    return 0;\n}"
+  }
+]
