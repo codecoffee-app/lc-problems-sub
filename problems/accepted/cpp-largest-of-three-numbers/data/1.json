@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "email": "mauryakoshnath@gmail.com",
+    "timestamp": 1797738564456,
+    "language": "cpp",
+    "status": "Accepted",
+    "code": "//Write your code here\n#include<iostream>\nusing namespace std;\n\nint main (){\n  int a, b , c;\n  cin>> a >> b >> c ;\n  if ( a > b && a > c ) {\n    cout << a ;\n  }\n  else if ( b > c ){\n    cout << b ;\n  }\n  else { \n  cout<< c ;\n  }\n  return 0;\n}"
+  },
+  {
+    "email": "poojakarale250@gmail.com",
+    "timestamp": 1797754672548,
+    "language": "cpp",
+    "status": "Accepted",
+    "code": "//Write your code here\n#include<iostream>\nusing namespace std;\n\nint main(){\n  int a, b, c;\n  cin >> a >> b >> c;\n  \n  if(a > b && a > c){\n    cout << a;\n  }\n  else if (b > a && b > c){\n    cout << b;\n    \n  }\n  else{\n    cout << c;\n  }\n  return 0;\n}"
+  }
+]
