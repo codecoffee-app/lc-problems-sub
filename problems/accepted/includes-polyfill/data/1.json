@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "email": "sathishmecece@gmail.com",
+    "timestamp": 1797828259018,
+    "language": "javascript",
+    "status": "Accepted",
+    "code": "//Do not change the function name\nvar solve = function(arr, value) {\n  for(let i=0; i<arr.length;i++){\n    if(arr[i] === value){\n      return true\n    }\n  }\n  return false;\n};"
+  }
+]
