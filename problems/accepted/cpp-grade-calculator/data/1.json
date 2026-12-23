@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "email": "mauryakoshnath@gmail.com",
+    "timestamp": 1797922534326,
+    "language": "cpp",
+    "status": "Accepted",
+    "code": "//Write your code here\n#include<iostream>\nusing namespace std;\nint main(){\nint n ;\n  cin>> n ;\n  if (n > 90 && n <= 100 ){\n    cout << \"A\";\n  }\n  \n  else if ( n > 80 && n <= 90 ){\n    cout<< \"B\";\n  }\n  else if ( n > 70 && n <= 80 ){\n    cout<< \"C\";\n  }\n  else if ( n > 60 && n <= 70){\n    cout<< \"D\";\n  }\n  else{ \n    cout<<\"F\";\n  }\n  return 0;\n}"
+  },
+  {
+    "email": "poojakarale250@gmail.com",
+    "timestamp": 1797957143232,
+    "language": "cpp",
+    "status": "Accepted",
+    "code": "//Write your code here\n#include<iostream>\nusing namespace std;\n\nint main(){\n  int m;\n  cin >> m;\n  \n  if(m >= 90){\n    cout << \"A\";\n  }\n  else if(m >= 80){\n    cout << \"B\";\n  }\n  else if(m >= 70){\n    cout << \"C\";\n  }\n  else if(m >= 60){\n    cout << \"D\";\n  }\n  else{\n    cout << \"F\";\n  }\n  return 0;\n  \n} "
+  }
+]
