@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "email": "mauryakoshnath@gmail.com",
+    "timestamp": 1798000637723,
+    "language": "cpp",
+    "status": "Accepted",
+    "code": "//Write your code here\n#include<iostream>\nusing namespace std;\nint main(){\n  int n ;\n  cin>> n ;\n  if (n == 1 ){\n    cout<<\"Monday\";\n  }\n     else if (n == 2){\n    cout<<\"Tuesday\";\n  }  \n   else if (n == 3){\n    cout<<\"Wednesday\";\n  }\n    else if (n == 4){\n    cout<<\"Thursday\";\n  }\n   else if (n == 5){\n    cout<<\"Friday\";\n  } \n else if (n == 6 ){\n    cout<<\"Saturday\";\n  }\n    else if (n == 7){\n    cout<<\"Sunday\";\n  }\n  return 0;\n}\n"
+  }
+]

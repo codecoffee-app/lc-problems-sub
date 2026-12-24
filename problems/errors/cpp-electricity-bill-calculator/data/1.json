@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "email": "mauryakoshnath@gmail.com",
+    "timestamp": 1798081659286,
+    "language": "cpp",
+    "status": "Wrong Answer",
+    "code": "//Write your code here\n#include<iostream>\nusing namespace std;\n\nint main (){\n  int n ; \n  cin>> n ;\n  if ( n <= 100 ){\n    cout<< (n * 5) << endl;\n  }\n  else if ( n > 100 && n <= 200 ){\n    int f1 = ((n - 100) * 7) + (100 * 5);\n    cout << f1 << endl;\n  } \n    else {\n      cout<< (n * 10 ) << endl;\n    }\n  return 0;\n}"
+  },
+  {
+    "email": "mauryakoshnath@gmail.com",
+    "timestamp": 1798082290943,
+    "language": "cpp",
+    "status": "Wrong Answer",
+    "code": "//Write your code here\n//Write your code here\n#include<iostream>\nusing namespace std;\n\nint main (){\n  int n ; \n  cin>> n ;\n  if ( n <= 100 ){\n    cout<< (n * 5) << endl;\n  }\n  else if ( n > 100 && n <= 200 ){\n    int f1 = ((n - 100) * 7) + (100 * 5);\n    cout << f1 << endl;\n  } \n    else {\n      int f2 = (( n - 200 ) * 10 ) + (100 * 5) + (100 * 7);\n    }\n  return 0;\n}"
+  }
+]
