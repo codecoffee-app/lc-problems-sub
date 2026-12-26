@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "email": "mauryakoshnath@gmail.com",
+    "timestamp": 1798173748438,
+    "language": "cpp",
+    "status": "Wrong Answer",
+    "code": "//Write your code here\n#include<iostream>\nusing namespace std;\nint main (){\n  char n ;\n  cin>> n ;\n  if ( n >= 'A'&& n <= 'Z'){\n    if ( n == 'A'|| n == 'E'|| n == 'I' || n == 'O' || n == 'U'){\n      cout<< \"Vowel\";\n    }\n    else {\n      cout << \"Consonant\";\n    }\n  }\n  \n    else if ( n >= 0  && n <= 9){\n      cout<< \"Digit\";\n    }\n  \n  else{\n    cout << \"Symbol\";\n  }\n  \n  return 0;\n}"
+  }
+]
