@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "email": "mauryakoshnath@gmail.com",
+    "timestamp": 1798341554667,
+    "language": "cpp",
+    "status": "Accepted",
+    "code": "//Write your code here\n#include<iostream>\n#include<cmath>\nusing namespace std;\nint main (){\n  int n;\n  cin>> n ;\n  cout << abs(n);\n  return 0;\n}"
+  }
+]
