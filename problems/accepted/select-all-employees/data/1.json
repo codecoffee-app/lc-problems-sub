@@ -68,5 +68,19 @@
     "language": "mysql",
     "status": "Accepted",
     "code": "select * from employees;"
+  },
+  {
+    "email": "mohddawoodkh@gmail.com",
+    "timestamp": 1798369894964,
+    "language": "mysql",
+    "status": "Accepted",
+    "code": "select * from employees\n;\n"
+  },
+  {
+    "email": "dudekulayashmin@gmail.com",
+    "timestamp": 1798385972609,
+    "language": "mysql",
+    "status": "Accepted",
+    "code": "SELECT * FROM Employees;"
   }
 ]
