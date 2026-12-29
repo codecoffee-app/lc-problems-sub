@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "email": "mauryakoshnath@gmail.com",
+    "timestamp": 1798440511653,
+    "language": "cpp",
+    "status": "Accepted",
+    "code": "//Write your code here\n#include<iostream>\n#include<string>\nusing namespace std;\nint main (){\n  int a , b   ;\n  cin >> a >> b   ;\n  char ch ;\n  cin >> ch ;\n  if ( ch == '+'){\n    cout << a + b ;\n  }\n   else if ( ch == '-'){\n    cout << a - b ;\n  }\n  else  if ( ch == '*'){\n    cout << a * b ;\n  }\n else  if  ( ch == '/'){\n    cout << a / b ;\n  }\n  \n  return 0;\n}"
+  }
+]
