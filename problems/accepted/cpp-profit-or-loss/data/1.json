@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "email": "mauryakoshnath@gmail.com",
+    "timestamp": 1798538201599,
+    "language": "cpp",
+    "status": "Accepted",
+    "code": "//Write your code here\n#include<iostream>\nusing namespace std;\nint main (){\n  int cp , sp ;\n  cin >> cp >> sp ;\n  int val = sp - cp ;\n  if ( val > 0 ){\n    cout << \"Profit\";\n  }\n  else if (val < 0){\n    cout<<\"Loss\";\n    \n  }\n  \n  else {\n    cout<< \"No Profit No Loss\";\n  }\n  \n  \n  \n return 0;\n}"
+  }
+]
